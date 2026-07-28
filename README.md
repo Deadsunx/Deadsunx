@@ -18,4 +18,4 @@ a dataset that builds itself from four public APIs on a schedule, and
 **[Ai-travel-Agent](https://github.com/Deadsunx/Ai-travel-Agent)**, a LangChain
 ReAct agent over FastAPI, Postgres and Redis.
 
-📫 oumartambatirera@gmail.com
+📫 oumartambatirera@gmail.com · [LinkedIn](https://www.linkedin.com/in/oumar-tirera-5a7a7b16b)
