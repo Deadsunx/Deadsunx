@@ -11,7 +11,7 @@ outcome exists*, then scored against a hand-written rule, a coin flip and the
 base rate. No lookahead is enforced by a test that corrupts every future day in
 the archive and demands the features come out byte-identical — it caught a
 feature reading two days ahead of itself.
-[Live scoreboard →](https://pas-vraiment-secret.vercel.app/)
+[Live scoreboard →](https://hindsight-deadsunx.vercel.app/)
 
 Also running **[daily-ephemeris](https://github.com/Deadsunx/daily-ephemeris)**,
 a dataset that builds itself from four public APIs on a schedule, and
