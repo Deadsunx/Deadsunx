@@ -6,7 +6,8 @@ internship.
 
 I'm interested in forecasting and calibration — whether a model's stated
 confidence survives contact with reality — and in agentic systems. I'd rather
-prove a claim with a test or an eval than with a demo.
+prove a claim with a test or an eval than with a demo. I build with AI coding
+agents, mainly Claude Code, and check what they produce with tests, evals and CI.
 
 **[Hindsight](https://github.com/Deadsunx/hindsight)** is where most of that
 goes: six falsifiable forecasts a day, committed to public git *before the
